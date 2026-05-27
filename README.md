@@ -11,7 +11,6 @@
 ## Description
 This repository contains the material for **Custom Code Adaptation for SAP S/4HANA**.
 
-
 **Table of Content**
 - [SAP Custom Code Adaptation for SAP S/4HANA](#sap-custom-code-adaptation-for-sap-s4hana)
   - [Description](#description)
